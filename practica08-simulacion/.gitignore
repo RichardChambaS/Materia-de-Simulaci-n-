@@ -1,0 +1,15 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.agents/
+.aws/
+.codex/
+.guia/
+*guia*.pdf
+*GUIA*.pdf
+informe/
+*.tex
+*.aux
+*.log
+*.zip
